@@ -1,0 +1,8 @@
+{
+  "name": "BrightXLearn - Computer Tuition Excellence",
+  "description": "A modern, animated educational platform for computer tuition classes ranging from Grade 3 to 12, featuring interactive curriculum and an integrated PDF viewer.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
